@@ -1,0 +1,86 @@
+{
+	"id3v2": {
+		"ver": 2,
+		"size": 4731,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TCM",
+				"size": 27,
+				"value": {
+					"text": "Composer V2"
+				}
+			},
+			{
+				"id": "TP3",
+				"size": 29,
+				"value": {
+					"text": "Conductor V2"
+				}
+			},
+			{
+				"id": "TT1",
+				"size": 41,
+				"value": {
+					"text": "ContentGrouping V2"
+				}
+			},
+			{
+				"id": "TCR",
+				"size": 29,
+				"value": {
+					"text": "Copyright V2"
+				}
+			},
+			{
+				"id": "TEN",
+				"size": 29,
+				"value": {
+					"text": "EncodedBy V2"
+				}
+			},
+			{
+				"id": "TSS",
+				"size": 41,
+				"value": {
+					"text": "EncoderSettings V2"
+				}
+			},
+			{
+				"id": "TXT",
+				"size": 27,
+				"value": {
+					"text": "Lyricist V2"
+				}
+			},
+			{
+				"id": "TP4",
+				"size": 29,
+				"value": {
+					"text": "MixArtist V2"
+				}
+			},
+			{
+				"id": "TPB",
+				"size": 29,
+				"value": {
+					"text": "Publisher V2"
+				}
+			},
+			{
+				"id": "TT3",
+				"size": 27,
+				"value": {
+					"text": "Subtitle V2"
+				}
+			},
+			{
+				"id": "TPA",
+				"size": 5,
+				"value": {
+					"text": "1/3"
+				}
+			}
+		]
+	}
+}

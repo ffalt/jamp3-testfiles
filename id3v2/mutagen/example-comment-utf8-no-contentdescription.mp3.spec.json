@@ -1,0 +1,69 @@
+{
+	"id3v2": {
+		"ver": 4,
+		"size": 13952,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TCON",
+				"size": 5,
+				"value": {
+					"text": "Rock"
+				}
+			},
+			{
+				"id": "TENC",
+				"size": 32,
+				"value": {
+					"text": "Exact Audio Copy   (Burst mode)"
+				}
+			},
+			{
+				"id": "TALB",
+				"size": 14,
+				"value": {
+					"text": "Trippin' Live"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 9,
+				"value": {
+					"text": "Dr. John"
+				}
+			},
+			{
+				"id": "TIT2",
+				"size": 9,
+				"value": {
+					"text": "Tipitina"
+				}
+			},
+			{
+				"id": "TRCK",
+				"size": 5,
+				"value": {
+					"text": "1/11"
+				}
+			},
+			{
+				"id": "COMM",
+				"size": 32,
+				"value": {
+					"id": "",
+					"language": "eng",
+					"text": "ÜberStandard - UberNet.org"
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 12742,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 3,
+					"description": ""
+				}
+			}
+		]
+	}
+}

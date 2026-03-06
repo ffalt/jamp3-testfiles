@@ -1,0 +1,18 @@
+{
+	"id3v2": {
+		"ver": 3,
+		"size": 1400902,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "APIC",
+				"size": 1398844,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 3,
+					"description": ""
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,76 @@
+{
+	"id3v2": {
+		"ver": 3,
+		"size": 51200,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TIT2",
+				"size": 31,
+				"value": {
+					"text": "Om Tryumbacom"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 19,
+				"value": {
+					"text": "Laraaji"
+				}
+			},
+			{
+				"id": "TRCK",
+				"size": 9,
+				"value": {
+					"text": "10"
+				}
+			},
+			{
+				"id": "TALB",
+				"size": 43,
+				"value": {
+					"text": "Vision Songs Vol. 1"
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 50769,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 3,
+					"description": "cover"
+				}
+			},
+			{
+				"id": "TYER",
+				"size": 13,
+				"value": {
+					"text": "2018"
+				}
+			},
+			{
+				"id": "COMM",
+				"size": 90,
+				"value": {
+					"id": "",
+					"language": "eng",
+					"text": "Visit http://laraajinumero.bandcamp.com"
+				}
+			},
+			{
+				"id": "TPE2",
+				"size": 19,
+				"value": {
+					"text": "Laraaji"
+				}
+			},
+			{
+				"id": "TSRC",
+				"size": 29,
+				"value": {
+					"text": "USCW61807910"
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,142 @@
+{
+	"id3v2": {
+		"ver": 3,
+		"size": 2829,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TCOM",
+				"size": 27,
+				"value": {
+					"text": "Composer V3"
+				}
+			},
+			{
+				"id": "TPE3",
+				"size": 29,
+				"value": {
+					"text": "Conductor V3"
+				}
+			},
+			{
+				"id": "TIT1",
+				"size": 41,
+				"value": {
+					"text": "ContentGrouping V3"
+				}
+			},
+			{
+				"id": "TCOP",
+				"size": 29,
+				"value": {
+					"text": "Copyright V3"
+				}
+			},
+			{
+				"id": "TENC",
+				"size": 29,
+				"value": {
+					"text": "EncodedBy V3"
+				}
+			},
+			{
+				"id": "TSSE",
+				"size": 41,
+				"value": {
+					"text": "EncoderSettings V3"
+				}
+			},
+			{
+				"id": "TOWN",
+				"size": 29,
+				"value": {
+					"text": "FileOwner V3"
+				}
+			},
+			{
+				"id": "TEXT",
+				"size": 27,
+				"value": {
+					"text": "Lyricist V3"
+				}
+			},
+			{
+				"id": "TPE4",
+				"size": 29,
+				"value": {
+					"text": "MixArtist V3"
+				}
+			},
+			{
+				"id": "TPUB",
+				"size": 29,
+				"value": {
+					"text": "Publisher V3"
+				}
+			},
+			{
+				"id": "TIT3",
+				"size": 27,
+				"value": {
+					"text": "Subtitle V3"
+				}
+			},
+			{
+				"id": "TPOS",
+				"size": 5,
+				"value": {
+					"text": "1/3"
+				}
+			},
+			{
+				"id": "GRP1",
+				"size": 39,
+				"value": {
+					"text": "ItunesGrouping V3"
+				}
+			},
+			{
+				"id": "MVNM",
+				"size": 35,
+				"value": {
+					"text": "MovementName V3"
+				}
+			},
+			{
+				"id": "MVIN",
+				"size": 17,
+				"value": {
+					"text": "6"
+				}
+			},
+			{
+				"id": "TCAT",
+				"size": 41,
+				"value": {
+					"text": "PodcastCategory V3"
+				}
+			},
+			{
+				"id": "TDES",
+				"size": 47,
+				"value": {
+					"text": "PodcastDescription V3"
+				}
+			},
+			{
+				"id": "TGID",
+				"size": 29,
+				"value": {
+					"text": "PodcastID V3"
+				}
+			},
+			{
+				"id": "TKWD",
+				"size": 41,
+				"value": {
+					"text": "PodcastKeywords V3"
+				}
+			}
+		]
+	}
+}

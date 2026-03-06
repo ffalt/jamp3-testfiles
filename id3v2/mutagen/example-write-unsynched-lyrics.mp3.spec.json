@@ -1,0 +1,46 @@
+{
+	"id3v2": {
+		"ver": 2,
+		"size": 133925,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TAL",
+				"size": 31,
+				"value": {
+					"text": "example album"
+				}
+			},
+			{
+				"id": "TP2",
+				"size": 45,
+				"value": {
+					"text": "example album artist"
+				}
+			},
+			{
+				"id": "TP1",
+				"size": 33,
+				"value": {
+					"text": "example artist"
+				}
+			},
+			{
+				"id": "TT2",
+				"size": 29,
+				"value": {
+					"text": "example song"
+				}
+			},
+			{
+				"id": "PIC",
+				"size": 31997,
+				"value": {
+					"mimeType": "JPG",
+					"pictureType": 3,
+					"description": ""
+				}
+			}
+		]
+	}
+}

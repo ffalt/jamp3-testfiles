@@ -1,0 +1,37 @@
+{
+	"id3v2": {
+		"ver": 4,
+		"size": 2212,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TALB",
+				"size": 27,
+				"value": {
+					"text": "A New Album"
+				}
+			},
+			{
+				"id": "TPE2",
+				"size": 41,
+				"value": {
+					"text": "A New Album Artist"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 29,
+				"value": {
+					"text": "A New Artist"
+				}
+			},
+			{
+				"id": "TIT2",
+				"size": 27,
+				"value": {
+					"text": "A New title"
+				}
+			}
+		]
+	}
+}

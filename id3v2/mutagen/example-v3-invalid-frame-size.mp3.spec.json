@@ -1,0 +1,90 @@
+{
+	"id3v2": {
+		"ver": 3,
+		"size": 117698,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TALB",
+				"size": 27,
+				"value": {
+					"text": "A New Album"
+				}
+			},
+			{
+				"id": "TPE2",
+				"size": 41,
+				"value": {
+					"text": "A New Album Artist"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 29,
+				"value": {
+					"text": "A New Artist"
+				}
+			},
+			{
+				"id": "TIT2",
+				"size": 27,
+				"value": {
+					"text": "A New title"
+				}
+			},
+			{
+				"id": "TCON",
+				"size": 14,
+				"value": {
+					"text": "(9)Metalcore"
+				}
+			},
+			{
+				"id": "TRCK",
+				"size": 5,
+				"value": {
+					"text": "2/9"
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 32005,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 3,
+					"description": ""
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 83374,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 4,
+					"description": ""
+				}
+			},
+			{
+				"id": "TYER",
+				"size": 6,
+				"value": {
+					"text": "2018"
+				}
+			},
+			{
+				"id": "TDAT",
+				"size": 6,
+				"value": {
+					"text": "0508"
+				}
+			},
+			{
+				"id": "TIME",
+				"size": 6,
+				"value": {
+					"text": "1539"
+				}
+			}
+		]
+	}
+}

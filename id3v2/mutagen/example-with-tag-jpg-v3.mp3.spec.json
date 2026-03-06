@@ -1,0 +1,46 @@
+{
+	"id3v2": {
+		"ver": 3,
+		"size": 34227,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TALB",
+				"size": 27,
+				"value": {
+					"text": "A New Album"
+				}
+			},
+			{
+				"id": "TPE2",
+				"size": 41,
+				"value": {
+					"text": "A New Album Artist"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 29,
+				"value": {
+					"text": "A New Artist"
+				}
+			},
+			{
+				"id": "TIT2",
+				"size": 27,
+				"value": {
+					"text": "A New title"
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 32005,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 3,
+					"description": ""
+				}
+			}
+		]
+	}
+}

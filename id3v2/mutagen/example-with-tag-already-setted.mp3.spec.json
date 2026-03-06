@@ -1,0 +1,39 @@
+{
+	"id3v2": {
+		"ver": 3,
+		"size": 34133,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TALB",
+				"size": 19,
+				"value": {
+					"text": "A Album"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 21,
+				"value": {
+					"text": "A Artist"
+				}
+			},
+			{
+				"id": "TIT2",
+				"size": 19,
+				"value": {
+					"text": "A title"
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 32005,
+				"value": {
+					"mimeType": "image/jpeg",
+					"pictureType": 3,
+					"description": ""
+				}
+			}
+		]
+	}
+}

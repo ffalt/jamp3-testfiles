@@ -1,0 +1,53 @@
+{
+	"id3v2": {
+		"ver": 4,
+		"size": 2345159,
+		"subversion": 0,
+		"frames": [
+			{
+				"id": "TIT2",
+				"size": 14,
+				"value": {
+					"text": "Медуза"
+				}
+			},
+			{
+				"id": "TPE1",
+				"size": 9,
+				"value": {
+					"text": "MATRANG"
+				}
+			},
+			{
+				"id": "TCON",
+				"size": 9,
+				"value": {
+					"text": "Hip-Hop"
+				}
+			},
+			{
+				"id": "TDRL",
+				"size": 6,
+				"value": {
+					"text": "2018"
+				}
+			},
+			{
+				"id": "TSSE",
+				"size": 15,
+				"value": {
+					"text": "Lavf55.33.100"
+				}
+			},
+			{
+				"id": "APIC",
+				"size": 2345036,
+				"value": {
+					"mimeType": "image/png",
+					"pictureType": 3,
+					"description": ""
+				}
+			}
+		]
+	}
+}
