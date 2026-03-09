@@ -103,7 +103,8 @@
 				"id": "PRIV",
 				"size": 18,
 				"value": {
-					"id": "WM/Mood"
+					"id": "WM/Mood",
+					"text": "Mood"
 				}
 			},
 			{

@@ -41,21 +41,24 @@
 				"id": "PRIV",
 				"size": 39,
 				"value": {
-					"id": "WM/MediaClassPrimaryID"
+					"id": "WM/MediaClassPrimaryID",
+					"guid": "D1607DBC-E323-4BE2-86A1-48A42A28441E"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 41,
 				"value": {
-					"id": "WM/MediaClassSecondaryID"
+					"id": "WM/MediaClassSecondaryID",
+					"guid": "00000000-0000-0000-0000-000000000000"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 31,
 				"value": {
-					"id": "WM/WMContentID"
+					"id": "WM/WMContentID",
+					"guid": "6CAF8A14-749E-41E3-963A-1F0A8B8B6EB0"
 				}
 			},
 			{
@@ -90,28 +93,32 @@
 				"id": "PRIV",
 				"size": 34,
 				"value": {
-					"id": "WM/WMCollectionID"
+					"id": "WM/WMCollectionID",
+					"guid": "D3CD8D93-6D92-4BDF-8A37-3C9F65DB4652"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 39,
 				"value": {
-					"id": "WM/WMCollectionGroupID"
+					"id": "WM/WMCollectionGroupID",
+					"guid": "D3CD8D93-6D92-4BDF-8A37-3C9F65DB4652"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 30,
 				"value": {
-					"id": "WM/Provider"
+					"id": "WM/Provider",
+					"text": "ZACR DBS"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 28,
 				"value": {
-					"id": "WM/UniqueFileIdentifier"
+					"id": "WM/UniqueFileIdentifier",
+					"text": ";"
 				}
 			},
 			{

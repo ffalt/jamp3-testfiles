@@ -23,51 +23,51 @@
       },
       {
         "id": "PRIV",
-        "binSize": 16,
         "value": {
-          "id": "WM/WMCollectionGroupID"
+          "id": "WM/WMCollectionGroupID",
+          "guid": "F3DD6B6D-A057-40EB-AC64-172616E660A1"
         }
       },
       {
         "id": "PRIV",
-        "binSize": 114,
         "value": {
-          "id": "WM/UniqueFileIdentifier"
+          "id": "WM/UniqueFileIdentifier",
+          "text": "AMGa_id=R  1096439;AMGp_id=P    13484;AMGt_id=T 11121007"
         }
       },
       {
         "id": "PRIV",
-        "binSize": 8,
         "value": {
-          "id": "WM/Provider"
+          "id": "WM/Provider",
+          "text": "AMG"
         }
       },
       {
         "id": "PRIV",
-        "binSize": 16,
         "value": {
-          "id": "WM/MediaClassPrimaryID"
+          "id": "WM/MediaClassPrimaryID",
+          "guid": "D1607DBC-E323-4BE2-86A1-48A42A28441E"
         }
       },
       {
         "id": "PRIV",
-        "binSize": 16,
         "value": {
-          "id": "WM/WMCollectionID"
+          "id": "WM/WMCollectionID",
+          "guid": "F3DD6B6D-A057-40EB-AC64-172616E660A1"
         }
       },
       {
         "id": "PRIV",
-        "binSize": 16,
         "value": {
-          "id": "WM/WMContentID"
+          "id": "WM/WMContentID",
+          "guid": "2429369F-6D05-4979-A2E1-ECE49EF6FCDD"
         }
       },
       {
         "id": "PRIV",
-        "binSize": 16,
         "value": {
-          "id": "WM/MediaClassSecondaryID"
+          "id": "WM/MediaClassSecondaryID",
+          "guid": "00000000-0000-0000-0000-000000000000"
         }
       }
     ]

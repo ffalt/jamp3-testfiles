@@ -36,28 +36,31 @@
 				"id": "PRIV",
 				"size": 39,
 				"value": {
-					"id": "WM/MediaClassPrimaryID"
+					"id": "WM/MediaClassPrimaryID",
+					"guid": "D1607DBC-E323-4BE2-86A1-48A42A28441E"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 31,
 				"value": {
-					"id": "WM/WMContentID"
+					"id": "WM/WMContentID",
+					"guid": "91600A75-AE46-47DD-9E6A-4C7129FE51CC"
 				}
 			},
 			{
 				"id": "PRIV",
-				"binSize": 16,
 				"value": {
-					"id": "WM/MediaClassSecondaryID"
+					"id": "WM/MediaClassSecondaryID",
+					"guid": "00000000-0000-0000-0000-000000000000"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 64,
 				"value": {
-					"id": "WM/UniqueFileIdentifier"
+					"id": "WM/UniqueFileIdentifier",
+					"text": "AMGa_id=R    30199;"
 				}
 			},
 			{
@@ -92,35 +95,40 @@
 				"id": "PRIV",
 				"size": 34,
 				"value": {
-					"id": "WM/WMCollectionID"
+					"id": "WM/WMCollectionID",
+					"guid": "BD7198E8-290B-4954-A255-12C4EF709970"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 39,
 				"value": {
-					"id": "WM/WMCollectionGroupID"
+					"id": "WM/WMCollectionGroupID",
+					"guid": "BD7198E8-290B-4954-A255-12C4EF709970"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 44,
 				"value": {
-					"id": "WM/Provider"
+					"id": "WM/Provider",
+					"text": "AMG & Microsoft"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 14,
 				"value": {
-					"id": "PeakValue"
+					"id": "PeakValue",
+					"num": 31495
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 17,
 				"value": {
-					"id": "AverageLevel"
+					"id": "AverageLevel",
+					"num": 4367
 				}
 			},
 			{

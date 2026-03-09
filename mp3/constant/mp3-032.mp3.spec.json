@@ -33,14 +33,16 @@
 				"id": "PRIV",
 				"size": 14,
 				"value": {
-					"id": "PeakValue"
+					"id": "PeakValue",
+					"num": 32767
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 17,
 				"value": {
-					"id": "AverageLevel"
+					"id": "AverageLevel",
+					"num": 6029
 				}
 			},
 			{

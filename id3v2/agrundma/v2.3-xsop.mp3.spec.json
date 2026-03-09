@@ -182,7 +182,8 @@
 			{
 				"id": "PRIV",
 				"value": {
-					"id": "PeakValue"
+					"id": "PeakValue",
+					"num": 23828
 				}
 			},
 			{
@@ -194,7 +195,8 @@
 			{
 				"id": "PRIV",
 				"value": {
-					"id": "AverageLevel"
+					"id": "AverageLevel",
+					"num": 2598
 				}
 			}
 		]

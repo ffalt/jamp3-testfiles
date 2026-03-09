@@ -8,14 +8,16 @@
 				"id": "PRIV",
 				"size": 39,
 				"value": {
-					"id": "WM/MediaClassPrimaryID"
+					"id": "WM/MediaClassPrimaryID",
+					"guid": "D1607DBC-E323-4BE2-86A1-48A42A28441E"
 				}
 			},
 			{
 				"id": "PRIV",
 				"size": 41,
 				"value": {
-					"id": "WM/MediaClassSecondaryID"
+					"id": "WM/MediaClassSecondaryID",
+					"guid": "00000000-0000-0000-0000-000000000000"
 				}
 			}
 		]
