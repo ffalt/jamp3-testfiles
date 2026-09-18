@@ -54,7 +54,10 @@
 					"channels": [
 						{
 							"adjustment": 4096,
-							"peak": 0,
+							"type": 0
+						},
+						{
+							"adjustment": 4096,
 							"type": 0
 						}
 					],
