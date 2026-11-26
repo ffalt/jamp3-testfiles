@@ -104,9 +104,16 @@
 			},
 			{
 				"id": "MVIN",
-				"size": 17,
+				"size": 3,
 				"value": {
 					"text": "6"
+				}
+			},
+			{
+				"id": "MVCN",
+				"size": 4,
+				"value": {
+					"text": "13"
 				}
 			},
 			{

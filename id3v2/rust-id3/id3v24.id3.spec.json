@@ -29,7 +29,11 @@
 				"id": "TRCK",
 				"size": 11,
 				"value": {
-					"text": "Track"
+					"text": "Track",
+					"list": [
+						"Track",
+						"1/1"
+					]
 				}
 			},
 			{
