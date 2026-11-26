@@ -22,7 +22,11 @@
 				"id": "TCON",
 				"size": 11,
 				"value": {
-					"text": "Rock/Live"
+					"text": "Rock\nLive",
+					"list": [
+						"Rock",
+						"Live"
+					]
 				}
 			},
 			{

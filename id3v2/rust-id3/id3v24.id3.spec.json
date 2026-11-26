@@ -15,7 +15,11 @@
 				"id": "TPE1",
 				"size": 23,
 				"value": {
-					"text": "Artist/Another Artist"
+					"text": "Artist\nAnother Artist",
+					"list": [
+						"Artist",
+						"Another Artist"
+					]
 				}
 			},
 			{

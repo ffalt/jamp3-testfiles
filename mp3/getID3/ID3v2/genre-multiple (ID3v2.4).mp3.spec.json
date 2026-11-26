@@ -34,7 +34,12 @@
 				"id": "TCON",
 				"size": 49,
 				"value": {
-					"text": "Celtic/Rock/Christmas"
+					"text": "Celtic\nRock\nChristmas",
+					"list": [
+						"Celtic",
+						"Rock",
+						"Christmas"
+					]
 				}
 			}
 		]
