@@ -27,7 +27,11 @@
         "size": 49,
         "value": {
           "id": "userTextDescription1",
-          "text": "userTextData1"
+          "text": "userTextData1\nuserTextData2",
+          "list": [
+            "userTextData1",
+            "userTextData2"
+          ]
         }
       },
       {
@@ -35,7 +39,11 @@
         "size": 60,
         "value": {
           "id": "QuodLibet::userTextDescription2",
-          "text": "userTextData1"
+          "text": "userTextData1\nuserTextData2",
+          "list": [
+            "userTextData1",
+            "userTextData2"
+          ]
         }
       },
       {
